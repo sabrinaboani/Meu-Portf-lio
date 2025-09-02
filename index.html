@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Portfólio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Meu Portfolio</h1>
+    <p>Sabrina Pinto Boani</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <p>Oi, meu nome é Sabrina Pinto Boani, tenho 19 anos e moro em São Paulo. No meu tempo livre, gosto de jogar jogos de lógica, montar quebra-cabeças e assistir filmes e séries. Comecei a me interessar por tecnologia em 2020, quando entrei na ETEC no curso de Análise e Desenvolvimento de Sistemas, mas não cheguei a concluir por motivos pessoais. Mais tarde, quando tive a oportunidade, decidi ingressar na faculdade para continuar meus estudos na área.</p>
+    </section>
+
+    <section id="formacao">
+        <h2>Formação</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Bacharelado em Engenharia de Software / Uninter</h3>
+                <p><strong>Ano:</strong> 2025 - 2028</p>
+                <p>Cursando</p>
+            </div>
+        </div>
+    </section>   
+    <section id="idiomas">
+        <h2>Idiomas</h2>
+        <div class="cards idiomas-cards">
+            <div class="card">
+                <h3>Inglês</h3>
+                <p>B1 - Intermediário</p>
+            </div>
+            <div class="card">
+            <h3>Espanhol</h3>
+            <p>B1 - Intermediário</p>
+            </div>
+        </div>
+</section>
+
+
+    <section id="habilidades">
+        <h2>Habilidades</h2>
+        <div class="skills">
+            <div class="skill"><img src="./imagens/htmllogo.png" alt="">HTML</div>
+            <div class="skill"><img src="./imagens/csslogo.png" alt="">CSS</div>
+            <div class="skill"><img src="./imagens/jslogo.png" alt="">JavaScript</div>
+            <div class="skill"><img src="./imagens/pythonlogo.png" alt="">Python</div>
+        </div>
+    </section>
+    <section id="portfolio">
+    <h2>Portfólio</h2>
+    <div class="cards portfolio-cards">
+        <div class="card">
+            <img src="./imagens/projeto1.png" alt="Projeto 1">
+            <div class="overlay">
+                <a href="https://sabrinaboani.github.io/Desmatamento/" target="_blank">Ver Projeto</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="./imagens/projeto2.png" alt="Projeto 2">
+            <div class="overlay">
+                <a href="https://sabrinaboani.github.io/Explorando-o-Universo/" target="_blank">Ver Projeto</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="./imagens/projeto3.png" alt="Projeto 3">
+            <div class="overlay">
+                <a href="https://sabrinaboani.github.io/Calculadora/" target="_blank">Ver Projeto</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="contato">
+        <h4>Contato</h4>
+        <form>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 - Sabrina Pinto Boani</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
